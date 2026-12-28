@@ -4,7 +4,7 @@ if (TARGET_MCU_VENDOR STREQUAL st)
     FetchContent_Declare(
         halst
         GIT_REPOSITORY https://github.com/embedded-pro/hal-st.git
-        GIT_TAG        752ab002c07e5f95acf8f1d038a2c74132cfbd8a # Unreleased
+        GIT_TAG        6c6c576e4d4f760449c99900a159f043035c8a68 # Unreleased
     )
 
     FetchContent_MakeAvailable(halst)
